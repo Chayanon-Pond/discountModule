@@ -1,0 +1,37 @@
+{
+  "campaigns": [
+    {
+      "type": "Fixed amount",
+      "category": "Coupon",
+      "amount": 50,
+      "description": "50 THB off entire cart"
+    },
+    {
+      "type": "Percentage discount",
+      "category": "Coupon",
+      "percentage": 10,
+      "description": "10% off entire cart"
+    },
+    {
+      "type": "Percentage discount by item category",
+      "category": "On Top",
+      "discountPercentage": 15,
+      "itemCategory": "Clothing",
+      "description": "15% off Clothing items"
+    },
+    {
+      "type": "Discount by points",
+      "category": "On Top",
+      "pointsRequired": 0,
+      "maxDiscountPercent": 20,
+      "description": "Use points for discount (max 20% of total)"
+    },
+    {
+      "type": "Special campaigns",
+      "category": "Seasonal",
+      "everyX": 300,
+      "discountY": 40,
+      "description": "40 THB off for every 300 THB spent"
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "description": "Example 1: Fixed Amount Discount",
+  "items": [
+    {
+      "name": "T-Shirt",
+      "price": 350,
+      "quantity": 1
+    },
+    {
+      "name": "Hat",
+      "price": 250,
+      "quantity": 1
+    }
+  ],
+  "campaigns": [
+    {
+      "type": "Fixed amount",
+      "category": "Coupon",
+      "amount": 50
+    }
+  ],
+  "expectedResult": {
+    "initialTotal": 600,
+    "finalPrice": 550,
+    "discount": 50
+  }
+}

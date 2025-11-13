@@ -1,0 +1,46 @@
+{
+  "description": "Example 6: Multiple Campaigns (One per Category)",
+  "items": [
+    {
+      "name": "T-Shirt",
+      "price": 350,
+      "quantity": 1,
+      "category": "Clothing"
+    },
+    {
+      "name": "Hat",
+      "price": 250,
+      "quantity": 1,
+      "category": "Accessories"
+    },
+    {
+      "name": "Belt",
+      "price": 230,
+      "quantity": 1,
+      "category": "Accessories"
+    }
+  ],
+  "campaigns": [
+    {
+      "type": "Fixed amount",
+      "category": "Coupon",
+      "amount": 50
+    },
+    {
+      "type": "Percentage discount by item category",
+      "category": "On Top",
+      "discountPercentage": 10,
+      "itemCategory": "Clothing"
+    },
+    {
+      "type": "Special campaigns",
+      "category": "Seasonal",
+      "everyX": 100,
+      "discountY": 10
+    }
+  ],
+  "expectedResult": {
+    "initialTotal": 830,
+    "note": "Applied in order: Coupon (830->780), On Top (780->738), Seasonal (738->668)"
+  }
+}

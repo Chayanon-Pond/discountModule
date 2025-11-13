@@ -1,0 +1,36 @@
+{
+  "description": "Example 4: Discount by Points",
+  "items": [
+    {
+      "name": "T-Shirt",
+      "price": 350,
+      "quantity": 1
+    },
+    {
+      "name": "Hat",
+      "price": 250,
+      "quantity": 1
+    },
+    {
+      "name": "Belt",
+      "price": 230,
+      "quantity": 1
+    }
+  ],
+  "campaigns": [
+    {
+      "type": "Discount by points",
+      "category": "On Top",
+      "pointsRequired": 0,
+      "maxDiscountPercent": 20
+    }
+  ],
+  "options": {
+    "customerPoints": 68
+  },
+  "expectedResult": {
+    "initialTotal": 830,
+    "finalPrice": 762,
+    "discount": 68
+  }
+}

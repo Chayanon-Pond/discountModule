@@ -1,0 +1,33 @@
+{
+  "description": "Example 5: Special Seasonal Campaign",
+  "items": [
+    {
+      "name": "T-Shirt",
+      "price": 350,
+      "quantity": 1
+    },
+    {
+      "name": "Hat",
+      "price": 250,
+      "quantity": 1
+    },
+    {
+      "name": "Belt",
+      "price": 230,
+      "quantity": 1
+    }
+  ],
+  "campaigns": [
+    {
+      "type": "Special campaigns",
+      "category": "Seasonal",
+      "everyX": 300,
+      "discountY": 40
+    }
+  ],
+  "expectedResult": {
+    "initialTotal": 830,
+    "finalPrice": 750,
+    "discount": 80
+  }
+}

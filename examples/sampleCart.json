@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "name": "Classic T-Shirt",
+      "price": 350,
+      "quantity": 1,
+      "category": "Clothing"
+    },
+    {
+      "name": "Baseball Hat",
+      "price": 250,
+      "quantity": 1,
+      "category": "Accessories"
+    },
+    {
+      "name": "Leather Belt",
+      "price": 230,
+      "quantity": 1,
+      "category": "Accessories"
+    }
+  ]
+}

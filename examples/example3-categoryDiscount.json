@@ -1,0 +1,42 @@
+{
+  "description": "Example 3: Percentage Discount by Category",
+  "items": [
+    {
+      "name": "T-Shirt",
+      "price": 350,
+      "quantity": 1,
+      "category": "Clothing"
+    },
+    {
+      "name": "Hoodie",
+      "price": 700,
+      "quantity": 1,
+      "category": "Clothing"
+    },
+    {
+      "name": "Watch",
+      "price": 850,
+      "quantity": 1,
+      "category": "Accessories"
+    },
+    {
+      "name": "Bag",
+      "price": 640,
+      "quantity": 1,
+      "category": "Accessories"
+    }
+  ],
+  "campaigns": [
+    {
+      "type": "Percentage discount by item category",
+      "category": "On Top",
+      "discountPercentage": 15,
+      "itemCategory": "Clothing"
+    }
+  ],
+  "expectedResult": {
+    "initialTotal": 2540,
+    "finalPrice": 2382.5,
+    "discount": 157.5
+  }
+}

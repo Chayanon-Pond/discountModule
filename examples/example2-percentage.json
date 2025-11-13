@@ -1,0 +1,27 @@
+{
+  "description": "Example 2: Percentage Discount",
+  "items": [
+    {
+      "name": "T-Shirt",
+      "price": 350,
+      "quantity": 1
+    },
+    {
+      "name": "Hat",
+      "price": 250,
+      "quantity": 1
+    }
+  ],
+  "campaigns": [
+    {
+      "type": "Percentage discount",
+      "category": "Coupon",
+      "percentage": 10
+    }
+  ],
+  "expectedResult": {
+    "initialTotal": 600,
+    "finalPrice": 540,
+    "discount": 60
+  }
+}

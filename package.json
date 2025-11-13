@@ -1,0 +1,27 @@
+{
+  "name": "discount-module",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "discountModule.js",
+  "scripts": {
+    "test": "node discountModule.test.js",
+    "demo": "node demo.js",
+    "dev": "nodemon demo.js"
+  },
+  "keywords": [
+    "discount",
+    "e-commerce",
+    "pricing",
+    "campaigns",
+    "shopping-cart"
+  ],
+  "author": "Chayanon",
+  "license": "ISC",
+  "description": "A comprehensive discount calculation module for e-commerce applications with support for multiple campaign types and intelligent stacking rules.",
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "eslint": "^9.39.1",
+    "globals": "^16.5.0",
+    "nodemon": "^3.1.10"
+  }
+}
